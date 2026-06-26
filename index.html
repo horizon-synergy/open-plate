@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Open Plate — Healthy Food. Complete Transparency.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@300;400;500;700&family=Google+Sans+Display:wght@300;400;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <span class="logo-mark">◍</span>
+                <span>Open Plate</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#why">Why Us</a></li>
+                <li><a href="#meals">Menu</a></li>
+                <li><a href="#nutrition">Nutrition</a></li>
+                <li><a href="#build">Build</a></li>
+                <li><a href="#delivery">Delivery</a></li>
+            </ul>
+            <a href="#download" class="nav-cta">Get the App</a>
+            <button class="nav-burger" aria-label="Menu" id="burger">
+                <span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#why">Why Us</a></li>
+            <li><a href="#meals">Menu</a></li>
+            <li><a href="#nutrition">Nutrition</a></li>
+            <li><a href="#build">Build</a></li>
+            <li><a href="#delivery">Delivery</a></li>
+            <li><a href="#download">Get the App</a></li>
+        </ul>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+            <div class="hero-orb hero-orb-3"></div>
+        </div>
+
+        <!-- Floating food cards -->
+        <div class="floating-cards">
+            <div class="food-card food-card-1 reveal-float">
+                <div class="food-card-emoji">🥑</div>
+                <div class="food-card-info">
+                    <span class="food-card-name">Avocado</span>
+                    <span class="food-card-cal">160 kcal</span>
+                </div>
+            </div>
+            <div class="food-card food-card-2 reveal-float" style="animation-delay:.4s">
+                <div class="food-card-emoji">🐟</div>
+                <div class="food-card-info">
+                    <span class="food-card-name">Salmon</span>
+                    <span class="food-card-cal">208 kcal</span>
+                </div>
+            </div>
+            <div class="food-card food-card-3 reveal-float" style="animation-delay:.8s">
+                <div class="food-card-emoji">🥗</div>
+                <div class="food-card-info">
+                    <span class="food-card-name">Garden Bowl</span>
+                    <span class="food-card-cal">340 kcal</span>
+                </div>
+            </div>
+            <div class="food-card food-card-4 reveal-float" style="animation-delay:1.1s">
+                <div class="food-card-emoji">🫐</div>
+                <div class="food-card-info">
+                    <span class="food-card-name">Blueberries</span>
+                    <span class="food-card-cal">57 kcal</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-tag reveal-up">Digital-first healthy restaurant</div>
+            <h1 class="hero-headline reveal-up" style="animation-delay:.1s">
+                Healthy food.<br /><em>Complete transparency.</em>
+            </h1>
+            <p class="hero-sub reveal-up" style="animation-delay:.2s">
+                Know exactly what you're eating — from farm to fork.<br />
+                Every ingredient, every calorie, every choice.
+            </p>
+            <div class="hero-actions reveal-up" style="animation-delay:.3s">
+                <a href="#meals" class="btn btn-primary">Explore Menu</a>
+                <a href="#download" class="btn btn-ghost">Download App</a>
+            </div>
+            <div class="hero-stats reveal-up" style="animation-delay:.4s">
+                <div class="stat">
+                    <span class="stat-num">100%</span>
+                    <span class="stat-label">Whole ingredients</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-num">0</span>
+                    <span class="stat-label">Hidden additives</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-num">48h</span>
+                    <span class="stat-label">Fresh prep window</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Nutrition ring -->
+        <div class="nutrition-ring-wrap reveal-float" style="animation-delay:.6s">
+            <svg class="nutrition-ring" viewBox="0 0 220 220" id="nutritionRing">
+                <circle class="ring-track" cx="110" cy="110" r="90" />
+                <circle class="ring-protein" cx="110" cy="110" r="90" stroke-dasharray="188 377"
+                    stroke-dashoffset="0" />
+                <circle class="ring-carbs" cx="110" cy="110" r="90" stroke-dasharray="141 377"
+                    stroke-dashoffset="-188" />
+                <circle class="ring-fat" cx="110" cy="110" r="90" stroke-dasharray="47 377" stroke-dashoffset="-329" />
+                <text x="110" y="100" class="ring-label-main">530</text>
+                <text x="110" y="122" class="ring-label-sub">kcal</text>
+            </svg>
+            <div class="ring-legend">
+                <div class="legend-item"><span class="dot dot-protein"></span>Protein 35%</div>
+                <div class="legend-item"><span class="dot dot-carbs"></span>Carbs 50%</div>
+                <div class="legend-item"><span class="dot dot-fat"></span>Fat 15%</div>
+            </div>
+        </div>
+
+        <div class="hero-scroll-hint">
+            <span>Scroll to explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- WHY OPEN PLATE -->
+    <section class="section why-section" id="why">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="eyebrow">Our promise</span>
+                <h2>Why Open Plate?</h2>
+                <p class="section-sub">Restaurants that hide their recipes hide their shortcuts. We show everything.</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card reveal-up">
+                    <div class="why-icon">🌿</div>
+                    <h3>Farm-Direct Sourcing</h3>
+                    <p>Every ingredient is traced back to the farm it came from. No middlemen, no mystery.</p>
+                </div>
+                <div class="why-card reveal-up" style="animation-delay:.1s">
+                    <div class="why-icon">📊</div>
+                    <h3>Live Nutrition Data</h3>
+                    <p>Every plate shows real-time macros, micros, and allergens before you order — not after.</p>
+                </div>
+                <div class="why-card reveal-up" style="animation-delay:.2s">
+                    <div class="why-icon">🧑‍🍳</div>
+                    <h3>Honest Cooking</h3>
+                    <p>No seed oils. No refined sugars. No deceptive portion sizes. Just honest, whole-food cooking.</p>
+                </div>
+                <div class="why-card reveal-up" style="animation-delay:.3s">
+                    <div class="why-icon">⚡</div>
+                    <h3>Ready in 12 Minutes</h3>
+                    <p>Prep-forward kitchens mean your meal is assembled fresh to order in minutes, not hours.</p>
+                </div>
+                <div class="why-card reveal-up" style="animation-delay:.4s">
+                    <div class="why-icon">♻️</div>
+                    <h3>Zero-Waste Packaging</h3>
+                    <p>100% compostable containers made from sugarcane pulp. Good for you and the planet.</p>
+                </div>
+                <div class="why-card reveal-up" style="animation-delay:.5s">
+                    <div class="why-icon">📱</div>
+                    <h3>Full Digital Control</h3>
+                    <p>Order, customise, track macros, and reorder favourites — entirely from your phone.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED MEALS -->
+    <section class="section meals-section" id="meals">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="eyebrow">Featured meals</span>
+                <h2>Built to fuel you.</h2>
+                <p class="section-sub">Chef-designed plates optimised for taste and nutrition in equal measure.</p>
+            </div>
+        </div>
+        <div class="meals-scroll-wrap">
+            <div class="meals-track">
+
+                <div class="meal-card reveal-up">
+                    <div class="meal-image meal-img-1">
+                        <div class="meal-badge">🔥 Popular</div>
+                    </div>
+                    <div class="meal-body">
+                        <div class="meal-tags">
+                            <span class="tag tag-green">High Protein</span>
+                            <span class="tag tag-blue">Gluten Free</span>
+                        </div>
+                        <h3 class="meal-name">Teriyaki Salmon Bowl</h3>
+                        <p class="meal-desc">Wild-caught salmon, brown rice, edamame, pickled ginger, sesame-ginger
+                            glaze.</p>
+                        <div class="meal-macros">
+                            <div class="macro"><span class="macro-val">42g</span><span class="macro-key">Protein</span>
+                            </div>
+                            <div class="macro"><span class="macro-val">58g</span><span class="macro-key">Carbs</span>
+                            </div>
+                            <div class="macro"><span class="macro-val">14g</span><span class="macro-key">Fat</span>
+                            </div>
+                            <div class="macro macro-cal"><span class="macro-val">534</span><span
+                                    class="macro-key">kcal</span></div>
+                        </div>
+                        <div class="meal-footer">
+                            <span class="meal-price">R89</span>
+                            <button class="meal-btn">Add to order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="meal-card reveal-up" style="animation-delay:.1s">
+                    <div class="meal-image meal-img-2">
+                        <div class="meal-badge meal-badge-leaf">🌱 Vegan</div>
+                    </div>
+                    <div class="meal-body">
+                        <div class="meal-tags">
+                            <span class="tag tag-purple">Plant Power</span>
+                            <span class="tag tag-green">Dairy Free</span>
+                        </div>
+                        <h3 class="meal-name">Rainbow Grain Bowl</h3>
+                        <p class="meal-desc">Quinoa, roasted sweet potato, chickpeas, purple cabbage, tahini drizzle.
+                        </p>
+                        <div class="meal-macros">
+                            <div class="macro"><span class="macro-val">18g</span><span class="macro-key">Protein</span>
+                            </div>
+                            <div class="macro"><span class="macro-val">72g</span><span class="macro-key">Carbs</span>
+                            </div>
+                            <div class="macro"><span class="macro-val">11g</span><span class="macro-key">Fat</span>
+                            </div>
+                            <div class="macro macro-cal"><span class="macro-val">456</span><span
+                                    class="macro-key">kcal</span></div>
+                        </div>
+                        <div class="meal-footer">
+                            <span class="meal-price">R74</span>
+                            <button class="meal-btn">Add to order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="meal-card reveal-up" style="animation-delay:.2s">
+                    <div class="meal-image meal-img-3">
+                        <div class="meal-badge meal-badge-red">🥩 Chef's Pick</div>
+                    </div>
+                    <div class="meal-body">
+                        <div class="meal-tags">
+                            <span class="tag tag-red">Keto</span>
+                            <span class="tag tag-blue">Gluten Free</span>
+                        </div>
+                        <h3 class="meal-name">Herb Chicken Plate</h3>
+                        <p class="meal-desc">Free-range chicken breast, roasted greens, cauliflower mash, herb oil.</p>
+                        <div class="meal-macros">
+                            <div class="macro"><span class="macro-val">51g</span><span class="macro-key">Protein</span>
+                            </div>
+                            <div class="macro"><span class="macro-val">14g</span><span class="macro-key">Carbs</span>
+                            </div>
+                            <div class="macro"><span class="macro-val">18g</span><span class="macro-key">Fat</span>
+                            </div>
+                            <div class="macro macro-cal"><span class="macro-val">418</span><span
+                                    class="macro-key">kcal</span></div>
+                        </div>
+                        <div class="meal-footer">
+                            <span class="meal-price">R82</span>
+                            <button class="meal-btn">Add to order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="meal-card reveal-up" style="animation-delay:.3s">
+                    <div class="meal-image meal-img-4">
+                        <div class="meal-badge meal-badge-leaf">🌱 Vegan</div>
+                    </div>
+                    <div class="meal-body">
+                        <div class="meal-tags">
+                            <span class="tag tag-green">Raw</span>
+                            <span class="tag tag-purple">Antioxidant</span>
+                        </div>
+                        <h3 class="meal-name">Green Goddess Wrap</h3>
+                        <p class="meal-desc">Spinach tortilla, avocado, sprouts, cucumber, green goddess hummus.</p>
+                        <div class="meal-macros">
+                            <div class="macro"><span class="macro-val">14g</span><span class="macro-key">Protein</span>
+                            </div>
+                            <div class="macro"><span class="macro-val">44g</span><span class="macro-key">Carbs</span>
+                            </div>
+                            <div class="macro"><span class="macro-val">16g</span><span class="macro-key">Fat</span>
+                            </div>
+                            <div class="macro macro-cal"><span class="macro-val">372</span><span
+                                    class="macro-key">kcal</span></div>
+                        </div>
+                        <div class="meal-footer">
+                            <span class="meal-price">R68</span>
+                            <button class="meal-btn">Add to order</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="meals-cta reveal-up">
+            <a href="#" class="btn btn-outline">View full menu →</a>
+        </div>
+    </section>
+
+    <!-- NUTRITION TRANSPARENCY -->
+    <section class="section nutrition-section" id="nutrition">
+        <div class="container nutrition-layout">
+            <div class="nutrition-text reveal-up">
+                <span class="eyebrow">Full transparency</span>
+                <h2>Nothing to hide.<br />Everything to see.</h2>
+                <p>We believe you have the right to know exactly what goes into your body. Every Open Plate meal comes
+                    with a full ingredient breakdown, sourcing notes, and real nutritional data — not estimates.</p>
+                <ul class="transparency-list">
+                    <li>
+                        <span class="check">✓</span>
+                        <div>
+                            <strong>Full ingredient list</strong>
+                            <p>Every item in your meal, ranked by weight.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="check">✓</span>
+                        <div>
+                            <strong>Sourcing origin</strong>
+                            <p>Farm name, location, and farming method.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="check">✓</span>
+                        <div>
+                            <strong>Allergen flags</strong>
+                            <p>14 major allergens clearly marked on every meal.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="check">✓</span>
+                        <div>
+                            <strong>Macro + micronutrients</strong>
+                            <p>Full panels including vitamins, minerals, and fibre.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="nutrition-card-wrap reveal-up" style="animation-delay:.2s">
+                <div class="nutrition-label-card">
+                    <div class="nl-header">
+                        <span class="nl-title">Nutrition Facts</span>
+                        <span class="nl-meal">Teriyaki Salmon Bowl</span>
+                    </div>
+                    <div class="nl-serving">Serving size: 1 bowl (480g)</div>
+                    <div class="nl-rule nl-rule-thick"></div>
+                    <div class="nl-cal-row">
+                        <span>Calories</span>
+                        <span class="nl-cal-val">534</span>
+                    </div>
+                    <div class="nl-rule nl-rule-thick"></div>
+                    <div class="nl-row">
+                        <span class="nl-item"><strong>Total Fat</strong></span>
+                        <span><strong>14g</strong></span>
+                    </div>
+                    <div class="nl-row nl-sub"><span>Saturated Fat</span><span>2.1g</span></div>
+                    <div class="nl-row nl-sub"><span>Trans Fat</span><span>0g</span></div>
+                    <div class="nl-row"><span><strong>Total
+                                Carbohydrates</strong></span><span><strong>58g</strong></span></div>
+                    <div class="nl-row nl-sub"><span>Dietary Fibre</span><span>6g</span></div>
+                    <div class="nl-row nl-sub"><span>Total Sugars</span><span>8g</span></div>
+                    <div class="nl-row"><span><strong>Protein</strong></span><span><strong>42g</strong></span></div>
+                    <div class="nl-rule"></div>
+                    <div class="nl-row"><span>Sodium</span><span>480mg</span></div>
+                    <div class="nl-row"><span>Vitamin D</span><span>12mcg</span></div>
+                    <div class="nl-row"><span>Omega-3</span><span>2.4g</span></div>
+                    <div class="nl-rule nl-rule-thick"></div>
+                    <div class="nl-source">
+                        <div class="nl-source-title">Ingredient origins</div>
+                        <div class="nl-source-item">🐟 Norwegian Atlantic Salmon · Wild-caught</div>
+                        <div class="nl-source-item">🌾 Brown Rice · Organic, Cape Farms</div>
+                        <div class="nl-source-item">🌿 Edamame · Non-GMO, Franschhoek Co-op</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BUILD YOUR OWN PLATE -->
+    <section class="section build-section" id="build">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="eyebrow">Build your plate</span>
+                <h2>Your meal, your rules.</h2>
+                <p class="section-sub">Mix and match bases, proteins, toppings, and sauces. Watch your macros update in
+                    real time.</p>
+            </div>
+            <div class="builder-layout">
+                <div class="builder-steps reveal-up">
+                    <div class="build-step active" data-step="1">
+                        <div class="step-num">1</div>
+                        <div class="step-info">
+                            <span class="step-title">Choose your base</span>
+                            <div class="step-options">
+                                <button class="step-opt active" onclick="selectOpt(this,'base')">Brown Rice</button>
+                                <button class="step-opt" onclick="selectOpt(this,'base')">Quinoa</button>
+                                <button class="step-opt" onclick="selectOpt(this,'base')">Greens</button>
+                                <button class="step-opt" onclick="selectOpt(this,'base')">Cauli Rice</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="build-step" data-step="2">
+                        <div class="step-num">2</div>
+                        <div class="step-info">
+                            <span class="step-title">Pick your protein</span>
+                            <div class="step-options">
+                                <button class="step-opt active" onclick="selectOpt(this,'protein')">Salmon</button>
+                                <button class="step-opt" onclick="selectOpt(this,'protein')">Chicken</button>
+                                <button class="step-opt" onclick="selectOpt(this,'protein')">Chickpeas</button>
+                                <button class="step-opt" onclick="selectOpt(this,'protein')">Tofu</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="build-step" data-step="3">
+                        <div class="step-num">3</div>
+                        <div class="step-info">
+                            <span class="step-title">Add toppings</span>
+                            <div class="step-options">
+                                <button class="step-opt active" onclick="selectOpt(this,'topping')">Avocado</button>
+                                <button class="step-opt" onclick="selectOpt(this,'topping')">Edamame</button>
+                                <button class="step-opt" onclick="selectOpt(this,'topping')">Pickled Ginger</button>
+                                <button class="step-opt" onclick="selectOpt(this,'topping')">Roasted Seeds</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="build-step" data-step="4">
+                        <div class="step-num">4</div>
+                        <div class="step-info">
+                            <span class="step-title">Choose your sauce</span>
+                            <div class="step-options">
+                                <button class="step-opt active" onclick="selectOpt(this,'sauce')">Tahini</button>
+                                <button class="step-opt" onclick="selectOpt(this,'sauce')">Miso Ginger</button>
+                                <button class="step-opt" onclick="selectOpt(this,'sauce')">Herb Oil</button>
+                                <button class="step-opt" onclick="selectOpt(this,'sauce')">No Sauce</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="builder-preview reveal-up" style="animation-delay:.2s">
+                    <div class="preview-plate">
+                        <div class="plate-circle">
+                            <div class="plate-emoji" id="plateEmoji">🥗</div>
+                        </div>
+                    </div>
+                    <div class="preview-macros">
+                        <div class="preview-macro">
+                            <div class="pm-bar-wrap">
+                                <div class="pm-bar pm-bar-p" id="proteinBar" style="width:60%"></div>
+                            </div>
+                            <span class="pm-label">Protein <strong id="proteinVal">38g</strong></span>
+                        </div>
+                        <div class="preview-macro">
+                            <div class="pm-bar-wrap">
+                                <div class="pm-bar pm-bar-c" id="carbsBar" style="width:75%"></div>
+                            </div>
+                            <span class="pm-label">Carbs <strong id="carbsVal">62g</strong></span>
+                        </div>
+                        <div class="preview-macro">
+                            <div class="pm-bar-wrap">
+                                <div class="pm-bar pm-bar-f" id="fatBar" style="width:35%"></div>
+                            </div>
+                            <span class="pm-label">Fat <strong id="fatVal">16g</strong></span>
+                        </div>
+                        <div class="preview-total">
+                            <span class="preview-kcal" id="totalKcal">548</span>
+                            <span class="preview-kcal-label">kcal</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" style="width:100%;margin-top:1.5rem">Add to Cart — R78</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DELIVERY -->
+    <section class="section delivery-section" id="delivery">
+        <div class="delivery-bg">
+            <div class="delivery-orb"></div>
+        </div>
+        <div class="container delivery-layout">
+            <div class="delivery-text reveal-up">
+                <div class="partner-badge">
+                    <span class="partner-icon">⚡</span>
+                    <span>Powered by</span>
+                    <strong>Vaia Xpress</strong>
+                </div>
+                <h2>From kitchen to door in under 30 minutes.</h2>
+                <p>We partnered exclusively with Vaia Xpress — South Africa's fastest urban delivery network — to ensure
+                    your meal arrives exactly as it left our kitchen. Hot, sealed, and on time.</p>
+                <div class="delivery-features">
+                    <div class="del-feat">
+                        <span class="del-feat-icon">📍</span>
+                        <div>
+                            <strong>Real-time tracking</strong>
+                            <p>Watch your rider live on the map.</p>
+                        </div>
+                    </div>
+                    <div class="del-feat">
+                        <span class="del-feat-icon">🌡️</span>
+                        <div>
+                            <strong>Temperature-sealed bags</strong>
+                            <p>Meals stay at serving temperature from door to door.</p>
+                        </div>
+                    </div>
+                    <div class="del-feat">
+                        <span class="del-feat-icon">🔔</span>
+                        <div>
+                            <strong>Proactive updates</strong>
+                            <p>Notifications at every step of your order.</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="#download" class="btn btn-primary" style="margin-top:2rem">Order Now</a>
+            </div>
+            <div class="delivery-visual reveal-up" style="animation-delay:.2s">
+                <div class="delivery-phone">
+                    <div class="phone-screen">
+                        <div class="phone-header">
+                            <span class="phone-time">12:34</span>
+                            <div class="phone-app-name">
+                                <span class="logo-mark" style="font-size:14px">◍</span> Open Plate
+                            </div>
+                        </div>
+                        <div class="phone-map">
+                            <div class="map-road map-road-h"></div>
+                            <div class="map-road map-road-v"></div>
+                            <div class="map-pin map-pin-dest">🏠</div>
+                            <div class="map-rider" id="mapRider">🛵</div>
+                        </div>
+                        <div class="phone-status">
+                            <div class="status-dot"></div>
+                            <div>
+                                <strong>On the way</strong>
+                                <p>Arriving in ~8 minutes</p>
+                            </div>
+                        </div>
+                        <div class="phone-order-peek">
+                            <span>🥗 Teriyaki Salmon Bowl</span>
+                            <span class="phone-order-price">R89</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="delivery-stat-pill pill-1">
+                    <span>⚡</span>
+                    <span>Avg. delivery: <strong>22 min</strong></span>
+                </div>
+                <div class="delivery-stat-pill pill-2">
+                    <span>⭐</span>
+                    <span>Driver rating: <strong>4.9</strong></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="eyebrow">What people say</span>
+                <h2>Loved by people who care about food.</h2>
+            </div>
+            <div class="testi-grid">
+                <div class="testi-card reveal-up">
+                    <div class="testi-stars">★★★★★</div>
+                    <p class="testi-text">"I've tried every healthy restaurant in Cape Town. Open Plate is the only one
+                        where I actually trust what I'm eating. The nutrition data is insane."</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">NK</div>
+                        <div>
+                            <strong>Naledi K.</strong>
+                            <span>Nutritionist · Cape Town</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-card testi-card-featured reveal-up" style="animation-delay:.1s">
+                    <div class="testi-stars">★★★★★</div>
+                    <p class="testi-text">"Finally — a restaurant that treats its customers like adults. I can see every
+                        ingredient, every calorie, and I can build exactly what fits my macros for the day."</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">JM</div>
+                        <div>
+                            <strong>James M.</strong>
+                            <span>Marathon runner · Johannesburg</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-card reveal-up" style="animation-delay:.2s">
+                    <div class="testi-stars">★★★★★</div>
+                    <p class="testi-text">"The Vaia Xpress delivery is legitimately the fastest I've ever seen. 19
+                        minutes door-to-door and the food was still steaming."</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">PT</div>
+                        <div>
+                            <strong>Priya T.</strong>
+                            <span>Software engineer · Sandton</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq-section" id="faq">
+        <div class="container faq-layout">
+            <div class="faq-header reveal-up">
+                <span class="eyebrow">FAQ</span>
+                <h2>Questions, honestly answered.</h2>
+            </div>
+            <div class="faq-list reveal-up" style="animation-delay:.1s">
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggleFaq(this)">
+                        <span>Where do your ingredients come from?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>Every ingredient is sourced from a curated network of South African farms we visit
+                            personally. You can see the origin of every component in-app when you view a meal's detail
+                            page.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggleFaq(this)">
+                        <span>Are the nutrition values accurate?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>Yes. We work with a certified nutritional laboratory to verify the macro and micronutrient
+                            content of every meal, recalculated whenever a recipe is updated. Values are never estimates
+                            from generic databases.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggleFaq(this)">
+                        <span>Can I accommodate allergies or intolerances?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>Absolutely. Our app lets you set dietary filters (gluten-free, nut-free, dairy-free, etc.)
+                            and every menu item is flagged against the 14 major allergens. Custom build plates allow
+                            full ingredient-level control.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggleFaq(this)">
+                        <span>How long does delivery take?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>Our average delivery time via Vaia Xpress is 22 minutes. Meals are assembled fresh to order
+                            and dispatched within 12 minutes of placement. We currently serve Cape Town and
+                            Johannesburg.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggleFaq(this)">
+                        <span>Is there a subscription or meal plan option?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>Yes — Open Plate+ subscribers can lock in weekly meal plans with macro targets, get free
+                            delivery on every order, and receive priority kitchen queuing. Plans start from R599/month.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DOWNLOAD -->
+    <section class="section download-section" id="download">
+        <div class="download-bg">
+            <div class="dl-orb dl-orb-1"></div>
+            <div class="dl-orb dl-orb-2"></div>
+        </div>
+        <div class="container">
+            <div class="download-layout">
+                <div class="download-text reveal-up">
+                    <span class="eyebrow eyebrow-light">Get the app</span>
+                    <h2 class="download-headline">Your plate, in your pocket.</h2>
+                    <p class="download-sub">Download Open Plate and start eating with full knowledge. Available on iOS
+                        and Android.</p>
+                    <div class="store-badges">
+                        <a href="#" class="store-badge">
+                            <div class="store-badge-inner">
+                                <span class="store-icon">🍎</span>
+                                <div>
+                                    <span class="store-small">Download on the</span>
+                                    <span class="store-big">App Store</span>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="#" class="store-badge">
+                            <div class="store-badge-inner">
+                                <span class="store-icon">▶</span>
+                                <div>
+                                    <span class="store-small">Get it on</span>
+                                    <span class="store-big">Google Play</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="download-stats">
+                        <div class="dl-stat">
+                            <span class="dl-stat-num">4.9</span>
+                            <span class="dl-stat-label">★ App Store</span>
+                        </div>
+                        <div class="dl-stat">
+                            <span class="dl-stat-num">50k+</span>
+                            <span class="dl-stat-label">Active users</span>
+                        </div>
+                        <div class="dl-stat">
+                            <span class="dl-stat-num">R0</span>
+                            <span class="dl-stat-label">Hidden fees</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="app-preview reveal-up" style="animation-delay:.2s">
+                    <div class="app-phone">
+                        <div class="app-screen">
+                            <div class="app-nav">
+                                <span class="logo-mark" style="font-size:16px">◍</span>
+                                <span style="font-weight:600;font-size:14px">Open Plate</span>
+                                <span>🛒</span>
+                            </div>
+                            <div class="app-greeting">Good morning, James 👋</div>
+                            <div class="app-macro-bar">
+                                <div class="app-macro-item">
+                                    <div class="app-macro-ring" style="--p:72%;--c:#8FC99B"></div>
+                                    <span>Protein</span>
+                                </div>
+                                <div class="app-macro-item">
+                                    <div class="app-macro-ring" style="--p:48%;--c:#6AAEDC"></div>
+                                    <span>Carbs</span>
+                                </div>
+                                <div class="app-macro-item">
+                                    <div class="app-macro-ring" style="--p:31%;--c:#F5B97E"></div>
+                                    <span>Fat</span>
+                                </div>
+                            </div>
+                            <div class="app-section-label">Recommended for you</div>
+                            <div class="app-card-row">
+                                <div class="app-mini-card">
+                                    <div class="app-mini-img"
+                                        style="background:linear-gradient(135deg,#8FC99B,#4A7C59)">🥗</div>
+                                    <span class="app-mini-name">Grain Bowl</span>
+                                    <span class="app-mini-cal">456 kcal</span>
+                                </div>
+                                <div class="app-mini-card">
+                                    <div class="app-mini-img"
+                                        style="background:linear-gradient(135deg,#6AAEDC,#2E6DA4)">🐟</div>
+                                    <span class="app-mini-name">Salmon Bowl</span>
+                                    <span class="app-mini-cal">534 kcal</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#" class="nav-logo">
+                    <span class="logo-mark">◍</span>
+                    <span>Open Plate</span>
+                </a>
+                <p>Healthy food. Complete transparency. Delivered fast.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram">◉</a>
+                    <a href="#" aria-label="Twitter">◈</a>
+                    <a href="#" aria-label="LinkedIn">◆</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <span class="footer-col-title">Menu</span>
+                <a href="#">Bowls</a>
+                <a href="#">Wraps</a>
+                <a href="#">Smoothies</a>
+                <a href="#">Sides</a>
+                <a href="#">Build Your Plate</a>
+            </div>
+            <div class="footer-col">
+                <span class="footer-col-title">Company</span>
+                <a href="#">Our Story</a>
+                <a href="#">Sourcing</a>
+                <a href="#">Nutrition Lab</a>
+                <a href="#">Press</a>
+                <a href="#">Careers</a>
+            </div>
+            <div class="footer-col">
+                <span class="footer-col-title">Support</span>
+                <a href="#">FAQ</a>
+                <a href="#">Contact Us</a>
+                <a href="#">Allergen Info</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Open Plate. All rights reserved. Delivered by Vaia Xpress.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
